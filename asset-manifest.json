@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/Web3-Wallet-Interface/static/css/main.a23eb67a.css",
+    "main.js": "/Web3-Wallet-Interface/static/js/main.c036edba.js",
+    "static/js/453.a4523e28.chunk.js": "/Web3-Wallet-Interface/static/js/453.a4523e28.chunk.js",
+    "static/media/banner-bg.png": "/Web3-Wallet-Interface/static/media/banner-bg.e0c7e83e0a6f9cc09236.png",
+    "static/media/features-bg.png": "/Web3-Wallet-Interface/static/media/features-bg.0346f69efe08d86b5606.png",
+    "static/media/fa-solid-900.ttf": "/Web3-Wallet-Interface/static/media/fa-solid-900.2582b0e4bcf85eceead0.ttf",
+    "static/media/fa-brands-400.ttf": "/Web3-Wallet-Interface/static/media/fa-brands-400.1815e00441357e01619e.ttf",
+    "static/media/fa-solid-900.woff2": "/Web3-Wallet-Interface/static/media/fa-solid-900.2463b90d9a316e4e5294.woff2",
+    "static/media/logo.png": "/Web3-Wallet-Interface/static/media/logo.3d20a14f239ef2d9180a.png",
+    "static/media/fa-brands-400.woff2": "/Web3-Wallet-Interface/static/media/fa-brands-400.c210719e60948b211a12.woff2",
+    "static/media/fa-regular-400.ttf": "/Web3-Wallet-Interface/static/media/fa-regular-400.914997e1bdfc990d0897.ttf",
+    "static/media/fa-regular-400.woff2": "/Web3-Wallet-Interface/static/media/fa-regular-400.89999bdf5d835c012025.woff2",
+    "static/media/fa-v4compatibility.ttf": "/Web3-Wallet-Interface/static/media/fa-v4compatibility.da94ef451f4969af06e6.ttf",
+    "static/media/fa-v4compatibility.woff2": "/Web3-Wallet-Interface/static/media/fa-v4compatibility.ea8f94e1d22e0d35ccd4.woff2",
+    "index.html": "/Web3-Wallet-Interface/index.html",
+    "main.a23eb67a.css.map": "/Web3-Wallet-Interface/static/css/main.a23eb67a.css.map",
+    "main.c036edba.js.map": "/Web3-Wallet-Interface/static/js/main.c036edba.js.map",
+    "453.a4523e28.chunk.js.map": "/Web3-Wallet-Interface/static/js/453.a4523e28.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a23eb67a.css",
+    "static/js/main.c036edba.js"
+  ]
+}
