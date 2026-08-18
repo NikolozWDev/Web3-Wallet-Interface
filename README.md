@@ -1,10 +1,10 @@
-# Web3 Wallet Interface
+# Web3 Wallet Interface:
 
 A browser-based Ethereum wallet interface built with React and Web3.js. Connects to MetaMask for viewing account balances and transferring ETH.
 
 **Live Demo:** [https://nikolozwdev.github.io/Web3-Wallet-Interface/](https://nikolozwdev.github.io/Web3-Wallet-Interface/)
 
-## Features
+## Features:
 
 - Connects to MetaMask through the Ethereum Provider API
 - Displays the active account address in both shortened and full formats
@@ -14,7 +14,7 @@ A browser-based Ethereum wallet interface built with React and Web3.js. Connects
 - Handles errors for missing MetaMask, invalid addresses, insufficient funds, and user-cancelled transactions
 - Two-column responsive layout that adjusts to smaller viewports
 
-## Built With
+## Built With:
 
 - React
 - Web3.js
